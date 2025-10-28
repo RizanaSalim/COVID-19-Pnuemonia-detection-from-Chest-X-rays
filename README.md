@@ -3,7 +3,7 @@
 “COVID-19 and Pneumonia Detection from Chest X-rays using Convolutional Neural Network (CNN) based on VGG-16 Architecture”
 
 🩻 Project Overview
-The goal of your project was to develop an AI model that could automatically detect whether a given chest X-ray image belonged to:
+The goal of this project was to develop an AI model that could automatically detect whether a given chest X-ray image belonged to:
 
 A Normal (healthy) person
 
@@ -12,7 +12,7 @@ A person with COVID-19 pneumonia
 A person with Bacterial pneumonia
 
 
-You achieved this using deep learning — specifically, a Convolutional Neural Network (CNN) model based on VGG-16 architecture, trained on a large dataset of chest X-ray images obtained from Kaggle.
+We achieved this using deep learning — specifically, a Convolutional Neural Network (CNN) model based on VGG-16 architecture, trained on a large dataset of chest X-ray images obtained from Kaggle.
 
 
 Finally, you wrapped the trained model into a GUI application that accepts an image as input and gives voice output stating the diagnosis.
